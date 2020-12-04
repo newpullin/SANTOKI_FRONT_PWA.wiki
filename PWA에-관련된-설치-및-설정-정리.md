@@ -18,5 +18,14 @@ nvm use {nodeJs_version}
 
 1. Please pick a preset => Manually select features 
 2. Check the features needed for your project 
+
+### our list
+
+* PWA
+* Babel
+* choose Vue Version
+* Router
+* Vuex
+
 3. Use history mode for router ? Y (#을 제거해줌)
 4. Where do you prefer plcaing config for... => 기본값 config 사용

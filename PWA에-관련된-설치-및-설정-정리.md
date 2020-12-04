@@ -4,6 +4,8 @@ nvm 다운로드
 
 nvm install {nodeJs_version}
 
+* 우리는 12.16.1 로 하도록 한다.
+
 nvm use {nodeJs_version}
 
 ## vue cli 설치

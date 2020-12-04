@@ -1,0 +1,20 @@
+## nodeJS 설치 
+
+nvm 다운로드
+
+nvm install {nodeJs_version}
+
+nvm use {nodeJs_version}
+
+## vue cli 설치
+
+```npm install -g @vue/cli ```
+
+### 프로젝트 생성
+
+``` vue create project_name ```
+
+1. Please pick a preset => Manually select features 
+2. Check the features needed for your project 
+3. Use history mode for router ? Y (#을 제거해줌)
+4. Where do you prefer plcaing config for... => 기본값 config 사용
